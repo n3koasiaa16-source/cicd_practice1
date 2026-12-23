@@ -7,4 +7,4 @@ RUN npm run build -- --base=/
 
 # Stage 2: ใช้งานจริงด้วย nginx
 FROM nginx:alpine
-COPY --from=build /app/dist
+COPY --from=build /app/dist 
